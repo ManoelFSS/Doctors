@@ -1,0 +1,6 @@
+@use "../../styles/mixins" as *;
+
+
+.button {
+  @include button(#00745A, #fff);
+}

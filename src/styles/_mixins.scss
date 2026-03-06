@@ -1,0 +1,58 @@
+
+
+@mixin title($size, $color) {
+  font-size: $size;
+  font-weight: bold;
+  color: $color;
+}
+
+@mixin button($bg, $color, $border: none, $radius:10px) {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: $bg;
+  color: $color;
+  padding: 1rem 1.5rem;
+  border-radius:  $radius;
+  border:  $border;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+
+  &:hover {
+    opacity: 0.9;
+  }
+}
+
+
+
+@mixin card(
+  $bg: #fff,
+  $color: #000,
+  $padding: 1.5rem,
+  $radius: 12px,
+  $border: solid 1px #000,
+  // $height,
+  // $width,
+) {
+  background: $bg;
+  color: $color;
+  padding: $padding;
+  border-radius: $radius;
+  border: $border;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-width: 300px;
+  text-align: center;
+  gap: 1rem;
+
+  &:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 16px rgba(0,0,0,0.12);
+  }
+}
+

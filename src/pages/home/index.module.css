@@ -1,0 +1,366 @@
+.banner {
+  display: flex;
+  flex-wrap: wrap;
+  padding-bottom: 50px;
+}
+@media (max-width: 1000px) {
+  .banner {
+    flex-direction: column;
+  }
+}
+.banner .left {
+  flex: 1;
+  display: flex;
+  padding: 5rem;
+}
+@media (max-width: 1000px) {
+  .banner .left {
+    justify-content: center;
+    padding: 2rem;
+  }
+}
+.banner .left .content {
+  max-width: 500px;
+  min-width: 300px;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+@media (max-width: 1000px) {
+  .banner .left .content {
+    width: 100%;
+    align-items: center;
+    text-align: center;
+  }
+}
+.banner .left .content button {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: #E5E5E5;
+  color: #000;
+  padding: 1rem 1.5rem;
+  border-radius: 50px;
+  border: none;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+.banner .left .content button:hover {
+  opacity: 0.9;
+}
+.banner .left .content h1 {
+  font-size: 3.5rem;
+  font-weight: bold;
+  color: #000;
+}
+@media (max-width: 430px) {
+  .banner .left .content h1 {
+    font-size: 2rem;
+    font-weight: bold;
+    color: #000;
+  }
+}
+.banner .left .content p {
+  font-size: 1.4rem;
+}
+@media (max-width: 430px) {
+  .banner .left .content p {
+    font-size: 1rem;
+  }
+}
+.banner .left .content .buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+}
+@media (max-width: 409px) {
+  .banner .left .content .buttons {
+    justify-content: center;
+    gap: 1rem;
+  }
+}
+.banner .left .content .buttons :nth-child(1) {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: #00745A;
+  color: #fff;
+  padding: 1rem 1.5rem;
+  border-radius: 10px;
+  border: none;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+.banner .left .content .buttons :nth-child(1):hover {
+  opacity: 0.9;
+}
+@media (max-width: 409px) {
+  .banner .left .content .buttons :nth-child(1) {
+    width: 100%;
+    justify-content: center;
+  }
+}
+.banner .left .content .buttons :nth-child(2) {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: #fff;
+  color: #000;
+  padding: 1rem 1.5rem;
+  border-radius: 10px;
+  border: 1px solid #000;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+.banner .left .content .buttons :nth-child(2):hover {
+  opacity: 0.9;
+}
+@media (max-width: 409px) {
+  .banner .left .content .buttons :nth-child(2) {
+    width: 100%;
+    justify-content: center;
+  }
+}
+.banner .right {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 300px;
+  padding: 1rem;
+}
+@media (max-width: 1000px) {
+  .banner .right {
+    display: none;
+  }
+}
+.banner .right .image {
+  padding-right: 1rem;
+}
+.banner .right .image img {
+  width: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+
+.mission, .Impacto {
+  background-color: #00745A;
+  padding: 3rem 5rem;
+}
+@media (max-width: 1000px) {
+  .mission, .Impacto {
+    padding: 3rem 2rem;
+  }
+}
+.mission h3, .Impacto h3 {
+  font-size: 3rem;
+  font-weight: bold;
+  color: #fff;
+}
+@media (max-width: 430px) {
+  .mission h3, .Impacto h3 {
+    font-size: 2rem;
+    font-weight: bold;
+    color: #fff;
+    text-align: center;
+  }
+}
+.mission p, .Impacto p {
+  font-size: 1.4rem;
+  color: rgba(255, 255, 255, 0.8470588235);
+  padding: 15px 0 2rem 0;
+}
+@media (max-width: 430px) {
+  .mission p, .Impacto p {
+    text-align: center;
+  }
+}
+.mission .cards, .Impacto .cards {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 5rem;
+  padding: 10px 0;
+}
+@media (max-width: 1000px) {
+  .mission .cards, .Impacto .cards {
+    gap: 2rem;
+  }
+}
+.mission .cards div, .Impacto .cards div {
+  flex: 1;
+  background: transparent;
+  color: #fff;
+  padding: 3rem;
+  border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.4862745098);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-width: 300px;
+  text-align: center;
+  gap: 1rem;
+}
+.mission .cards div:hover, .Impacto .cards div:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+}
+@media (max-width: 1000px) {
+  .mission .cards div, .Impacto .cards div {
+    background: transparent;
+    color: #fff;
+    padding: 2rem;
+    border-radius: 10px;
+    border: 1px solid rgba(255, 255, 255, 0.4862745098);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-width: 300px;
+    text-align: center;
+    gap: 1rem;
+  }
+  .mission .cards div:hover, .Impacto .cards div:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+  }
+}
+.mission .cards div h4, .Impacto .cards div h4 {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #fff;
+}
+@media (max-width: 430px) {
+  .mission .cards div h4, .Impacto .cards div h4 {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #fff;
+  }
+}
+.mission .cards div p, .Impacto .cards div p {
+  font-size: 1.3rem;
+  font-weight: 400;
+  color: rgba(255, 255, 255, 0.6901960784);
+}
+@media (max-width: 430px) {
+  .mission .cards div p, .Impacto .cards div p {
+    font-size: 1rem;
+  }
+}
+
+.Impacto {
+  background-color: #ffffff;
+  padding: 3rem 5rem;
+}
+@media (max-width: 1000px) {
+  .Impacto {
+    padding: 3rem 2rem;
+  }
+}
+.Impacto h3 {
+  font-size: 3rem;
+  font-weight: bold;
+  color: #000000;
+}
+@media (max-width: 430px) {
+  .Impacto h3 {
+    font-size: 2rem;
+    font-weight: bold;
+    color: #000000;
+    text-align: center;
+  }
+}
+.Impacto p {
+  font-size: 1.4rem;
+  color: rgba(0, 0, 0, 0.8470588235);
+  padding: 15px 0 2rem 0;
+}
+@media (max-width: 430px) {
+  .Impacto p {
+    text-align: center;
+  }
+}
+.Impacto .cards {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 5rem;
+  padding: 10px 0;
+}
+@media (max-width: 1000px) {
+  .Impacto .cards {
+    gap: 2rem;
+  }
+}
+.Impacto .cards div {
+  flex: 1;
+  background: transparent;
+  color: #000000;
+  padding: 3rem;
+  border-radius: 10px;
+  border: 1px solid rgba(0, 0, 0, 0.4862745098);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-width: 300px;
+  text-align: center;
+  gap: 1rem;
+}
+.Impacto .cards div:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+}
+@media (max-width: 1000px) {
+  .Impacto .cards div {
+    background: transparent;
+    color: #000000;
+    padding: 2rem;
+    border-radius: 10px;
+    border: 1px solid rgba(0, 0, 0, 0.4862745098);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-width: 300px;
+    text-align: center;
+    gap: 1rem;
+  }
+  .Impacto .cards div:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+  }
+}
+.Impacto .cards div h4 {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #00745A;
+}
+@media (max-width: 430px) {
+  .Impacto .cards div h4 {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #000000;
+  }
+}
+.Impacto .cards div p {
+  font-size: 1.3rem;
+  font-weight: 400;
+  color: rgba(0, 0, 0, 0.6901960784);
+}
+@media (max-width: 430px) {
+  .Impacto .cards div p {
+    font-size: 1rem;
+  }
+}/*# sourceMappingURL=index.module.css.map */

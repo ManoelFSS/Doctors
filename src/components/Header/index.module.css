@@ -1,0 +1,22 @@
+.header {
+  display: flex;
+  justify-content: space-between;
+  padding: 1.2rem 5rem;
+  border-bottom: 1px solid #000;
+}
+@media (max-width: 1000px) {
+  .header {
+    padding: 1.2rem 2rem;
+  }
+}
+
+.right {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+}
+@media (max-width: 1000px) {
+  .right {
+    display: none;
+  }
+}/*# sourceMappingURL=index.module.css.map */

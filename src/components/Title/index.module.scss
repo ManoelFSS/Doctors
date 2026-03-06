@@ -1,0 +1,5 @@
+@use "../../styles/mixins" as *;
+
+.title {
+  @include title(1.1rem, #000);
+}

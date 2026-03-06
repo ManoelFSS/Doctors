@@ -1,0 +1,249 @@
+@use "../../styles/mixins" as *;
+
+
+.banner {
+  display: flex;
+  flex-wrap: wrap;
+  padding-bottom: 50px;
+
+  @media (max-width: 1000px) {
+    flex-direction: column;
+  }
+
+  .left {
+    flex: 1;
+    display: flex;
+    padding: 5rem ;
+
+    @media (max-width: 1000px) {
+       justify-content: center;
+       padding: 2rem;
+    }
+
+    .content {
+      max-width: 500px;
+      min-width: 300px;
+      display: flex;
+      flex-direction: column;
+      gap: 2rem;
+
+      @media (max-width: 1000px) {
+        width: 100%;
+        align-items: center;
+        text-align: center;
+      }
+
+      button {
+        @include button(#E5E5E5, #000, none, 50px);
+      }
+
+      h1 {
+        @include title(3.5rem, #000);
+
+        @media (max-width: 430px) {
+           @include title(2rem, #000);
+        }
+      }
+
+      p {
+        font-size: 1.4rem;
+        @media (max-width: 430px) {
+          font-size: 1rem;
+        }
+      }
+
+      .buttons {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 2rem;
+
+        @media (max-width: 409px) {
+           justify-content: center;
+           gap: 1rem;
+        }
+
+        :nth-child(1) {
+          @include button(#00745A, #fff);
+          @media (max-width: 409px) {
+            width: 100%;
+            justify-content: center;
+          }
+        }
+
+        :nth-child(2) {
+          @include button(#fff, #000, 1px solid #000);
+          @media (max-width: 409px) {
+            width: 100%;
+            justify-content: center;
+          }
+        }
+      }
+    }
+  }
+
+  .right {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 300px;
+    padding: 1rem ;
+
+    @media (max-width: 1000px) {
+      display: none;
+    }
+
+   
+
+    .image {   
+      padding-right: 1rem;
+  
+      img {
+        width: 100%;
+        object-fit: cover;
+      }
+    }
+  }
+}
+
+.mission, .Impacto {
+  background-color: #00745A;
+  padding: 3rem 5rem;
+
+  @media (max-width: 1000px) {
+    padding: 3rem 2rem;
+  }
+
+  h3 {
+    @include title(3rem, #fff);
+    @media (max-width: 430px) {
+      @include title(2rem, #fff);
+      text-align: center;
+    }
+  }
+
+  p {
+    font-size:1.4rem;
+    color: #ffffffd8;
+    padding: 15px 0 2rem 0;
+    @media (max-width: 430px) {
+      text-align: center;
+    }
+  }
+
+  .cards {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 5rem;
+    padding: 10px 0;
+
+    @media (max-width: 1000px) {
+      gap: 2rem;
+    }
+
+    div {
+      flex: 1;
+
+      @include card(transparent, #fff, 3rem, 10px, 1px solid #ffffff7c, );
+      @media (max-width: 1000px) {
+        @include card(transparent, #fff, 2rem, 10px, 1px solid #ffffff7c,);
+      }
+       
+      h4 {
+        @include title(2rem, #fff);
+        @media (max-width: 430px) {
+          @include title(1.5rem, #fff);
+        }
+      }
+
+      p {
+        font-size: 1.3rem;
+        font-weight: 400;
+        color: #ffffffb0;
+ 
+        @media (max-width: 430px) {
+          font-size: 1rem;
+        }
+      }
+
+    }
+     
+  }
+ 
+}
+
+.Impacto {
+  background-color: #ffffff;
+  padding: 3rem 5rem;
+
+  @media (max-width: 1000px) {
+    padding: 3rem 2rem;
+  }
+
+  h3 {
+    @include title(3rem, #000000);
+    @media (max-width: 430px) {
+      @include title(2rem, #000000);
+      text-align: center;
+    }
+  }
+
+  p {
+    font-size:1.4rem;
+    color: #000000d8;
+    padding: 15px 0 2rem 0;
+    @media (max-width: 430px) {
+      text-align: center;
+    }
+  }
+
+  .cards {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 5rem;
+    padding: 10px 0;
+
+    @media (max-width: 1000px) {
+      gap: 2rem;
+    }
+
+    div {
+      flex: 1;
+
+      @include card(transparent, #000000, 3rem, 10px, 1px solid #0000007c, );
+      @media (max-width: 1000px) {
+        @include card(transparent, #000000, 2rem, 10px, 1px solid #0000007c,);
+      }
+       
+      h4 {
+        @include title(2rem, #00745A);
+        @media (max-width: 430px) {
+          @include title(1.5rem, #000000);
+        }
+      }
+
+      p {
+        font-size: 1.3rem;
+        font-weight: 400;
+        color: #000000b0;
+ 
+        @media (max-width: 430px) {
+          font-size: 1rem;
+        }
+      }
+
+    }
+     
+  }
+ 
+}
+
+
+  // $bg: #fff,
+  // $padding: 1.5rem,
+  // $radius: 12px,
+  // $border: solid 1px #000,
+  // $height,
+  // $width,
