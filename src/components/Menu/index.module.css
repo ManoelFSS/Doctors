@@ -1,7 +1,10 @@
 .menu {
   display: flex;
-  color: #000;
-  font-size: 1.1rem;
+}
+.menu .link {
   font-weight: bold;
   cursor: pointer;
+  color: #000;
+  text-decoration: none;
+  font-size: 1.2rem;
 }/*# sourceMappingURL=index.module.css.map */

@@ -1,12 +1,11 @@
 import styles from "./index.module.scss";
+import { Link } from "react-router-dom";
 
 const Menu = () => {
   return (
-     <nav className={styles.menu}>
-        <ul>
-          <li>Home</li>
-        </ul>
-     </nav>
+    <nav className={styles.menu}>
+      <Link className={styles.link} to="/">Home</Link>
+    </nav>
   );
 };
 

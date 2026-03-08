@@ -1,0 +1,83 @@
+@use "../../styles/mixins" as *;
+
+
+.Voluntary {
+  background-color: #ffffff;
+  padding: 3rem 5rem;
+  text-align: center;
+  margin-top: 90px;
+
+  @media (max-width: 1000px) {
+    padding: 3rem 2rem;
+  }
+
+  h3 {
+    @include title(3rem, #000000);
+    @media (max-width: 430px) {
+      @include title(2rem, #000000);
+      text-align: center;
+    }
+  }
+
+  p {
+    font-size:1.4rem;
+    color: #000000d8;
+    padding: 15px 0 2rem 0;
+    @media (max-width: 430px) {
+      text-align: center;
+    }
+  }
+
+  .cards {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 5rem;
+    padding: 10px 0;
+
+    @media (max-width: 1000px) {
+      gap: 2rem;
+    }
+
+    div {
+      flex: 1;
+
+      @include card(transparent, #000000, 3rem, 10px, 1px solid #0000007c, );
+      @media (max-width: 1000px) {
+        @include card(transparent, #000000, 2rem, 10px, 1px solid #0000007c,);
+      }
+       
+      h4 {
+        @include title(2rem, #00745A);
+        @media (max-width: 430px) {
+          @include title(1.6rem, #00745A);
+        }
+      }
+
+      p {
+        font-size: 1.2rem;
+        font-weight: 400;
+        color: #000000b0;
+ 
+        @media (max-width: 430px) {
+          font-size: 1rem;
+        }
+      }
+
+    }
+     
+  }
+ 
+}
+
+.form {
+  display: flex;
+  justify-content: center;
+  background-color: #00745A;
+  padding: 3rem 5rem;
+  
+  @media (max-width: 1000px) {
+    padding: 3rem 2rem;
+  }
+}
+

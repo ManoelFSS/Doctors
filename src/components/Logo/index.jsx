@@ -4,12 +4,12 @@ import Image from "../../assets/images/heart.png";
 
 const Logo = () => {
   return (
-    <div className={styles.logo}>
+    <section className={styles.logo}>
       <img src={Image} alt="Logo, coração verde" />
-      <Title H="h2">
+      <Title H="h2" >
         Médicos & Dentistas
       </Title>
-    </div>
+    </section>
   );
 };
 

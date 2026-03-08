@@ -1,0 +1,123 @@
+.Voluntary {
+  background-color: #ffffff;
+  padding: 3rem 5rem;
+  text-align: center;
+  margin-top: 90px;
+}
+@media (max-width: 1000px) {
+  .Voluntary {
+    padding: 3rem 2rem;
+  }
+}
+.Voluntary h3 {
+  font-size: 3rem;
+  font-weight: bold;
+  color: #000000;
+}
+@media (max-width: 430px) {
+  .Voluntary h3 {
+    font-size: 2rem;
+    font-weight: bold;
+    color: #000000;
+    text-align: center;
+  }
+}
+.Voluntary p {
+  font-size: 1.4rem;
+  color: rgba(0, 0, 0, 0.8470588235);
+  padding: 15px 0 2rem 0;
+}
+@media (max-width: 430px) {
+  .Voluntary p {
+    text-align: center;
+  }
+}
+.Voluntary .cards {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 5rem;
+  padding: 10px 0;
+}
+@media (max-width: 1000px) {
+  .Voluntary .cards {
+    gap: 2rem;
+  }
+}
+.Voluntary .cards div {
+  flex: 1;
+  background: transparent;
+  color: #000000;
+  padding: 3rem;
+  border-radius: 10px;
+  border: 1px solid rgba(0, 0, 0, 0.4862745098);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-width: 300px;
+  max-width: 450px;
+  text-align: center;
+  gap: 1rem;
+}
+.Voluntary .cards div:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+}
+@media (max-width: 1000px) {
+  .Voluntary .cards div {
+    background: transparent;
+    color: #000000;
+    padding: 2rem;
+    border-radius: 10px;
+    border: 1px solid rgba(0, 0, 0, 0.4862745098);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-width: 300px;
+    max-width: 450px;
+    text-align: center;
+    gap: 1rem;
+  }
+  .Voluntary .cards div:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+  }
+}
+.Voluntary .cards div h4 {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #00745A;
+}
+@media (max-width: 430px) {
+  .Voluntary .cards div h4 {
+    font-size: 1.6rem;
+    font-weight: bold;
+    color: #00745A;
+  }
+}
+.Voluntary .cards div p {
+  font-size: 1.2rem;
+  font-weight: 400;
+  color: rgba(0, 0, 0, 0.6901960784);
+}
+@media (max-width: 430px) {
+  .Voluntary .cards div p {
+    font-size: 1rem;
+  }
+}
+
+.form {
+  display: flex;
+  justify-content: center;
+  background-color: #00745A;
+  padding: 3rem 5rem;
+}
+@media (max-width: 1000px) {
+  .form {
+    padding: 3rem 2rem;
+  }
+}/*# sourceMappingURL=index.module.css.map */

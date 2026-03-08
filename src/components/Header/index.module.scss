@@ -1,10 +1,17 @@
-
+@import '../../styles/mixins';
 
 .header {
   display: flex;
+  position: fixed;
+  top: 0;
+  right: 0;
+  left: 0;
+  z-index: 10;
+  width: 100%;
   justify-content: space-between;
   padding: 1.2rem 5rem;
   border-bottom: 1px solid #000;
+  background-color: #fff;
 
   @media (max-width: 1000px) {
     padding: 1.2rem 2rem;
@@ -16,7 +23,32 @@
   align-items: center;
   gap: 2rem;
 
+  .link {
+    text-decoration: none;
+  }
+
   @media (max-width: 1000px) {
-    display: none;
+    flex-direction: column;
+    height: calc(100vh - 90px);
+    position: fixed;
+    right: 0px;
+    top: 90px;
+    padding-top: 2rem;
+    background-color: #f1f0f0;
+    overflow: hidden;
+    border-radius: 10px 0 0 10px;
+    transition: all 0.1s ease;
   }
 }
+
+
+.mobile {
+    display: none;
+     @media (max-width: 1000px) {
+      display: block;
+
+      button {
+        padding: 0.8rem   ;
+      }
+    }
+  }
